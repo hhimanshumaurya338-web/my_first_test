@@ -1,22 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mera Portfolio</title>
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .hero-section {
+      background: linear-gradient(135deg, #0d6efd 0%, #0a58ca 100%);
+      color: white;
+      padding: 120px 0 100px;
+    }
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      object-position: top; /* chehra na kate iske liye */
+      border: 5px solid rgba(255, 255, 255, 0.3);
+    }
+    .project-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+    }
+    .project-img {
+      height: 220px;
+      object-fit: cover;
+    }
+    .skill-badge {
+      font-size: 0.95rem;
+      padding: 10px 18px;
+    }
+    section {
+      padding: 80px 0;
+    }
+  </style>
 </head>
-<body>
-    <h1>inline java script</h1>
-    <button  onclick="alert('Hello how are you')"> click here</button>
-    <button onclick="alert('my name is divya maurya')"> hello</button>
-<h1>internal java script</h1>
-</body>
-<script>
-    document.write("Hello js");
-</script>
-<h1>external java script</h1>
-<button onclick="showdata()"> click</button>
-<script src="./main.js"></script>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav">
 
-</main>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <i class="bi bi-code-slash text-primary me-1"></i> DevPortfolio
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero-section text-center">
+    <div class="container">
+      <img src="./WhatsApp Image 2026-12-08 at 1.35.06 PM.jpeg" alt="Divya Maurya" class="rounded-circle profile-img mb-4 shadow">
+
+      <h1 class="display-4 fw-bold mb-2">Namaste, Main <span class="text-warning">Divya Maurya</span> Hoon</h1>
+      <p class="lead mb-4 fs-4">Web Developer | Front-End Designer | Creator</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#projects" class="btn btn-light btn-lg px-4 fw-semibold">Mere Projects Dekhein</a>
+        <a href="#contact" class="btn btn-outline-light btn-lg px-4">Contact Karein</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="bg-light">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Mere Baare Mein</h2>
+          <p class="text-muted fs-5">
+            Main ek dedicated ITI student hoon jo hands-on training, safety standards aur real-world technical kaam par focus karta/karti hoon. Technical knowledge ke alawa mujhe naye skills explore karna, projects banana aur khud ko continuously upgrade karna pasand hai. Mera goal apni trade aur modern skills dono ko combine karke ek strong career banana hai.
+          </p>
+          <p class="text-muted">
+            Mera goal aise web solutions banana hai jo har device—mobile, tablet aur desktop—par behtareen dikhein aur smoothly kaam karein.
+          </p>
+          <div class="row mt-4 g-3">
+            <div class="col-sm-6">
+              <div class="p-3 bg-white rounded shadow-sm border-start border-4 border-primary">
+                <h5 class="fw-bold mb-1">10+ Projects</h5>
+                <small class="text-muted">Successfully Completed</small>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="p-3 bg-white rounded shadow-sm border-start border-4 border-success">
+                <h5 class="fw-bold mb-1">100% Responsive</h5>
+                <small class="text-muted">Mobile-Friendly Design</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Workspace" class="img-fluid rounded-4 shadow">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-2">Mere Skills</h2>
+      <p class="text-muted mb-5">Jin technologies aur tools par main kaam karta hoon</p>
+      
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <i class="bi bi-filetype-html display-4 text-danger mb-3"></i>
+            <h5 class="fw-bold">HTML5 & CSS3</h5>
+            <p class="text-muted mb-0">Semantic layout, Flexbox, Grid aur modern responsive styling.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <i class="bi bi-bootstrap display-4 text-primary mb-3"></i>
+            <h5 class="fw-bold">Bootstrap 5</h5>
+            <p class="text-muted mb-0">Fast prototyping, grid system, components aur Bootstrap Icons.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm p-4">
+            <i class="bi bi-filetype-js display-4 text-warning mb-3"></i>
+            <h5 class="fw-bold">JavaScript & jQuery</h5>
+            <p class="text-muted mb-0">Interactive features, form validation aur DOM manipulation.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-5 d-flex justify-content-center flex-wrap gap-2">
+        <span class="badge bg-dark skill-badge rounded-pill">Responsive Design</span>
+        <span class="badge bg-secondary skill-badge rounded-pill">Git & GitHub</span>
+        <span class="badge bg-dark skill-badge rounded-pill">UI/UX Basics</span>
+        <span class="badge bg-secondary skill-badge rounded-pill">Landing Pages</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold mb-2">Mere Projects</h2>
+        <p class="text-muted">Kuch kaam jo maine haal hi mein banaye hain</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm project-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" class="card-img-top project-img" alt="Business Website">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Business Website</h5>
+              <p class="card-text text-muted">Bootstrap 5 se bani multi-page responsive website jisme Home, About aur Contact pages hain.</p>
+              <div class="mt-auto">
+                <a href="#" class="btn btn-primary btn-sm me-2"><i class="bi bi-eye me-1"></i> Live Demo</a>
+                <a href="#" class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm project-card">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=80" class="card-img-top project-img" alt="Personal Blog Layout">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Personal Blog Layout</h5>
+              <p class="card-text text-muted">Clean cards, category sidebar aur mobile-friendly navigation bar ke saath blog template.</p>
+              <div class="mt-auto">
+                <a href="#" class="btn btn-primary btn-sm me-2"><i class="bi bi-eye me-1"></i> Live Demo</a>
+                <a href="#" class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm project-card">
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=800&q=80" class="card-img-top project-img" alt="Landing Page">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fw-bold">Landing Page</h5>
+              <p class="card-text text-muted">Product showcase ke liye hero banner, features section aur call-to-action buttons wala page.</p>
+              <div class="mt-auto">
+                <a href="#" class="btn btn-primary btn-sm me-2"><i class="bi bi-eye me-1"></i> Live Demo</a>
+                <a href="#" class="btn btn-outline-dark btn-sm"><i class="bi bi-github me-1"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold mb-2">Contact Karein</h2>
+            <p class="text-muted">Kisi project ya sawaal ke liye mujhe message bhejein</p>
+          </div>
+          
+          <div class="card border-0 shadow-sm p-4 p-md-5">
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label fw-semibold">Aapka Naam</label>
+                  <input type="text" class="form-control" id="name" placeholder="Apna naam likhein" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-semibold">Email Address</label>
+                  <input type="email" class="form-control" id="email" placeholder="example@gmail.com" required>
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label fw-semibold">Subject</label>
+                  <input type="text" class="form-control" id="subject" placeholder="Kis baare mein baat karni hai?">
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label fw-semibold">Message</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Apna message yahan likhein..." required></textarea>
+                </div>
+                <div class="col-12 text-center mt-4">
+                  <button type="submit" class="btn btn-primary btn-lg px-5">
+                    <i class="bi bi-send me-2"></i> Message Bhejein
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+      <div class="mb-3">
+        <a href="#" class="text-white fs-4 mx-2"><i class="bi bi-github"></i></a>
+        <a href="#" class="text-white fs-4 mx-2"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="text-white fs-4 mx-2"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-white fs-4 mx-2"><i class="bi bi-youtube"></i></a>
+      </div>
+      <p class="mb-0 text-secondary">&copy; 2026 Divya Maurya. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
+
